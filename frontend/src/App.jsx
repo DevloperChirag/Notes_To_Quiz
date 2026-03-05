@@ -30,7 +30,7 @@ export default function App() {
 
     try {
       const response = await axios.post(
-        "http://127.0.0.1:8000/generate-quiz-from-pdf",
+        "https://notes-to-quiz-798t.onrender.com/generate-quiz-from-pdf",
         formData,
       );
       setQuiz(response.data);
